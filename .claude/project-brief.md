@@ -1,9 +1,9 @@
 # Project Brief — On the Other Side
 
 This document is the vision: what we are building and why. Concrete decisions and the
-step-by-step plan for the current version live in [plan-0.1.md](./plan-0.1.md); the survey of
+step-by-step plan for the current version live in [plan-0.1.md](./webapp/plan-0.1.md); the survey of
 existing visual novel engines those decisions lean on is in
-[engine-research.md](./engine-research.md).
+[engine-research.md](./webapp/engine-research.md).
 
 ## Goal
 
