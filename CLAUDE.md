@@ -2,10 +2,10 @@
 
 Monorepo of **On the Other Side** (a visual novel and its site), npm workspaces:
 
-| Workspace      | What                               | Notes                                                                                     |
-| -------------- | ---------------------------------- | ----------------------------------------------------------------------------------------- |
-| `apps/webapp`  | the game (React, Vite, own engine) | [apps/webapp/CLAUDE.md](apps/webapp/CLAUDE.md) — read it before touching the game         |
-| `apps/landing` | the landing page                   | [apps/landing/README.md](apps/landing/README.md) — stack not chosen yet, awaiting mockups |
+| Workspace      | What                               | Notes                                                                                                      |
+| -------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `apps/webapp`  | the game (React, Vite, own engine) | [apps/webapp/CLAUDE.md](apps/webapp/CLAUDE.md) — read it before touching the game                          |
+| `apps/landing` | the landing page                   | [apps/landing/README.md](apps/landing/README.md) — React + Vite, all page text and links in `src/content/` |
 
 Work on a workspace follows that workspace's CLAUDE.md. This file holds only what is shared.
 

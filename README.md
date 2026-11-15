@@ -5,7 +5,7 @@ A visual novel built as a web application, and its landing page — one monorepo
 | Workspace                    | What                                                       |
 | ---------------------------- | ---------------------------------------------------------- |
 | [apps/webapp](apps/webapp)   | the game: React + TypeScript on Vite, MobX, its own engine |
-| [apps/landing](apps/landing) | the landing page (just started)                            |
+| [apps/landing](apps/landing) | the landing page: React + Vite, content in `src/content/`  |
 
 Notes, plans and design references are in [.claude/](.claude/README.md).
 
